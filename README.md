@@ -4,9 +4,6 @@ The main objective is to replicate the core functionality of the UNT Campus Reso
 
 The program is a menu-driven C++ command-line application. Students can reserve campus resources (study rooms, laptops, calculators, lab equipment, and tutoring appointments), join waiting lists for resources that are taken, cancel reservations, and undo the most recent cancellation.
 
-
-GitHub repository: https://github.com/TLania/CSCE2110Project
-
 # Team
  Member | Components 
  Taylor Lania | Linked List Implementation, Complexity Analysis, Reporting
